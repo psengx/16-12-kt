@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(#503d9c 70%, #343434 70%);
+}
+.scene {
+  position: relative;
+  height: 100%;
+}
+.car {
+  position: absolute;
+  bottom: 50px;
+  width: 200px;
+  height: 80px;
+  animation-name: ride;
+  animation-duration: 5s;
+  animation-direction: alternate;
+  animation-iteration-count: infinite; /* пусть вечно туда-сюда катается */
+}
+.car_top {
+  position: absolute;
+  left: 40px;
+  top: 0;
+  width: 120px;
+  height: 30px;
+  background-color: #bee639;
+  border-radius: 10px 10px 0 0;
+}
+.car_bottom {
+  position: absolute;
+  bottom: 20px;
+  width: 200px;
+  height: 40px;
+  background-color: #bee639;
+  border-radius: 10px;
+}
+.car_wheel {
+  position: absolute;
+  bottom: 0;
+  width: 30px;
+  height: 30px;
+  background-color: #222;
+  border-radius: 50%;
+}
+
+.car_wheel_left {
+  left: 30px;
+}
+
+.car_wheel_right {
+  right: 30px;
+}
+
+@keyframes ride {
+  from {
+  position: absolute;
+  left: 0px;
+  }
+  to {
+  position: absolute;
+  left: calc(100vw - 250px); /* патамушта ширина машинки 200 */
+  }
+}
